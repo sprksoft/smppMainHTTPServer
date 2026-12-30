@@ -16,7 +16,7 @@
   background-color: var(--text-color);
   opacity: 0.7;
   border-radius: 1000px;
-  margin: 0rem 5rem;
+  margin: 0rem 3rem;
 }
 
 .smpp-logo-big {
@@ -60,6 +60,18 @@
   font-weight: 500;
   opacity: 0.8;
 }
+
+.product-shot {
+  width: 30rem;
+  max-width: 42vw;
+  height: auto;
+  box-sizing: border-box;
+  margin: 1.5rem auto 0;
+  border: var(--card-border);
+  border-radius: 1.5rem;
+  box-shadow: 0px 0px 30px 5px var(--shadow-color);
+}
+
 h1 {
   font-size: 3rem;
   margin-top: 0;
@@ -88,7 +100,8 @@ h2 {
   font-size: 1.3rem;
   background-color: var(--background);
   box-shadow: 0px 0px 30px 5px var(--shadow-color);
-  border-radius: 2rem;
+  border: var(--card-border);
+  border-radius: var(--radius-card);
   padding: 0rem 0.5rem;
 }
 
@@ -168,6 +181,11 @@ h2 {
 
   .product-main-description {
     display: none;
+  }
+
+  .product-shot {
+    margin-top: 1rem;
+    border-radius: 0.8rem;
   }
 
   .smpp-logo-big {

@@ -80,31 +80,23 @@ const prodPreviewDescriptionsENG = [
   window.jsTranslations.homework_check ||
     `Quickly check if you made your <span class="accent-text">homework</span>`,
 ];
-const prodPreviewImagesPrimary = [
-  "media/previewWeather.webp",
-  "media/previewPlanner1.webp",
-  "media/previewDelijn.webp",
-  "media/previewPlanner2.webp",
-];
 const prodPreviewImages = [
-  "media/previewWeather.png",
-  "media/previewPlanner1.png",
-  "media/previewDelijn.png",
-  "media/previewPlanner2.png",
+  "/media/shot-weather.webp",
+  "/media/shot-planner.webp",
+  "/media/shot-delijn.webp",
+  "/media/shot-tasks.webp",
 ];
 const prodPreviewTitles = [
   window.jsTranslations.weather_title || "Weather 🌧️",
   window.jsTranslations.planner_title || "Planner 📆",
   window.jsTranslations.delijn_title || "Delijn 🚌",
-  window.jsTranslations.planner_title || "Planner 📆",
+  window.jsTranslations.tasks_title || "Tasks ✅",
 ];
 let activeTimeIndex = 0;
 
 function updateProdPreview() {
   document.getElementById("preview-prod-description").innerHTML =
     prodPreviewDescriptionsENG[activeTimeIndex];
-  document.getElementById("preview-prod-img-primary-source").srcset =
-    prodPreviewImagesPrimary[activeTimeIndex];
   document.getElementById("preview-prod-img").src =
     prodPreviewImages[activeTimeIndex];
   document.getElementById("preview-prod-title").innerText =
@@ -196,21 +188,11 @@ document
 updateClock(false);
 
 let activeFunIndex = 0;
-const funApps = [
-  document.getElementById("fun-app-flappy"),
-  document.getElementById("fun-app-snake"),
-  document.getElementById("fun-app-plant"),
-  document.getElementById("fun-app-gc"),
-];
-const funAppMedia = [
-  "media/previewFlappy.mp4",
-  "media/previewSnake.mp4",
-  "media/previewPlant.mp4",
-  "media/previewGC.mp4",
-];
+const funApps = [...document.querySelectorAll(".fun-app-container")];
 
 function updateFunPreviewData() {
-  document.getElementById("fun-app-preview").src = funAppMedia[activeFunIndex];
+  document.getElementById("fun-app-preview").src =
+    funApps[activeFunIndex].dataset.video;
 }
 
 function updateFunPreview(shouldAnimate, extraFun) {
@@ -332,21 +314,17 @@ document.getElementById("fun-app-snake").addEventListener("click", () => {
   }
   lastClickedOn = 1;
 });
-document.getElementById("fun-app-plant").addEventListener("click", () => {
-  let shouldAnimate = activeFunIndex != 2;
-  activeFunIndex = 2;
-  if (lastClickedOn != 2) {
-    updateFunPreview(shouldAnimate, false);
-  }
-  lastClickedOn = 2;
-});
-document.getElementById("fun-app-gc").addEventListener("click", () => {
-  let shouldAnimate = activeFunIndex != 3;
-  activeFunIndex = 3;
-  if (lastClickedOn != 3) {
-    updateFunPreview(shouldAnimate, false);
-  }
-  lastClickedOn = 3;
+// Flappy (0) and Snake (1) have their own handlers above
+funApps.forEach((funApp, index) => {
+  if (index < 2) return;
+  funApp.addEventListener("click", () => {
+    let shouldAnimate = activeFunIndex != index;
+    activeFunIndex = index;
+    if (lastClickedOn != index) {
+      updateFunPreview(shouldAnimate, false);
+    }
+    lastClickedOn = index;
+  });
 });
 const targetElement = document.getElementById("fun-container");
 const funObserver = new IntersectionObserver((entries) => {
@@ -359,3 +337,27 @@ const funObserver = new IntersectionObserver((entries) => {
 });
 
 funObserver.observe(targetElement);
+
+const testerPanel = document.getElementById("tester-panel");
+const testerPicker = document.getElementById("tester-themes");
+const testerThemes = document.querySelectorAll(".tester-theme");
+
+function showTesterTheme(button) {
+  testerThemes.forEach((theme) =>
+    theme.classList.toggle("active", theme === button)
+  );
+  testerPanel.style.cssText = button.style.cssText;
+  // Like in the extension, the picker itself follows the chosen theme too
+  ["base00", "base01", "base02", "text"].forEach((color) =>
+    testerPicker.style.setProperty(
+      `--picker-${color}`,
+      button.style.getPropertyValue(`--t-${color}`)
+    )
+  );
+  testerPanel.style.backgroundImage = `url("/media/themes/${button.dataset.id}.webp")`;
+}
+
+testerThemes.forEach((button) =>
+  button.addEventListener("click", () => showTesterTheme(button))
+);
+showTesterTheme(testerThemes[0]);

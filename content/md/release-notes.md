@@ -1,3 +1,28 @@
+# 7.0.0
+
+## New ✨
+
+- **Widget tray** at the bottom, sorted by category 🧩
+- Press **W** to search for a widget 🔍
+- Add the same widget **as often as you like** ➕
+- **Quicks** widget with your favorite links ⚡
+- **Photo** widget with your own images 🖼️
+- **Snow** widget, and a snowman to build ⛄
+- **New themes**, like North Cascades and Dark Cascades 🏔️
+- **Smartschool look**: pick "Disable themes" in the settings to get the original style back 🧡
+
+## Updates 🚀
+
+- **Theme editor**: pick colors straight from your background and add some grain 🎨
+- **Quick menu** searches better and goes deep into your courses 🔎
+- **Pomodoro, Grades, Calendar, Notes and Countdown** got a fresh style 💅
+
+## Reworks 🔧
+
+- **Planner** widget follows the colors of your theme 📅
+- **Tasks** widget: open tasks in the planner, check them off and undo it if needed ✅
+- **Weather overlays** 🌨️
+
 # 6.0.0
 
 ## New ✨

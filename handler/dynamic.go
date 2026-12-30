@@ -51,19 +51,7 @@ func SetLanguageHandler(w http.ResponseWriter, r *http.Request) {
 	}
 	http.Redirect(w, r, redirect, http.StatusSeeOther)
 }
-func RenderTemplate(w http.ResponseWriter, tmpl string, data any) {
-	t, err := template.ParseFiles("content/template/template.html", tmpl)
-	if err != nil {
-		log.Printf("Failed to parse templates: %v, error: %v", tmpl, err)
-		http.Error(w, "404 Not Found", http.StatusNotFound)
-		return
-	}
 
-	err = t.Execute(w, data)
-	if err != nil {
-		log.Printf("Error executing template %s: %v", tmpl, err)
-	}
-}
 func DynamicHandler(w http.ResponseWriter, r *http.Request) {
 	page := strings.ToLower(r.URL.Path[1:])
 	pageTitle := "Title"
@@ -174,6 +162,7 @@ func DynamicHandler(w http.ResponseWriter, r *http.Request) {
 		"homework_check":    i18n.TranslateString(localizer, "js_homework_check", nil),
 		"weather_title":     i18n.TranslateString(localizer, "js_weather_title", nil),
 		"planner_title":     i18n.TranslateString(localizer, "js_planner_title", nil),
+		"tasks_title":       i18n.TranslateString(localizer, "js_tasks_title", nil),
 		"delijn_title":      i18n.TranslateString(localizer, "js_delijn_title", nil),
 		"volume_turn_on":    i18n.TranslateString(localizer, "js_volume_turn_on", nil),
 		"volume_continue":   i18n.TranslateString(localizer, "js_volume_continue", nil),
@@ -191,6 +180,8 @@ func DynamicHandler(w http.ResponseWriter, r *http.Request) {
 		MarkdownHTML     template.HTML
 		Lang             string
 		JSTranslations   map[string]string
+		ThemeCards       []ThemeCard
+		TesterThemes     []TesterTheme
 	}{
 		Page:           page,
 		ThemeCSS:       cssThemeFile,
@@ -203,6 +194,8 @@ func DynamicHandler(w http.ResponseWriter, r *http.Request) {
 		MarkdownHTML:   markdownHTML,
 		Lang:           lang,
 		JSTranslations: jsTranslations,
+		ThemeCards:     themeCards,
+		TesterThemes:   testerThemes,
 	}
 
 	// Render template with proper localization

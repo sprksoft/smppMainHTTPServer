@@ -1,5 +1,11 @@
 html {
   --icon-size: 2.5rem;
+  /* Shapes shared with the extension */
+  --radius-card: 2rem;
+  --radius-inner: 1.1rem;
+  --radius-pill: 100vmax;
+  --card-border-color: color-mix(in srgb, var(--text-color) 16%, transparent);
+  --card-border: 3px solid var(--card-border-color);
   --button-gradient: linear-gradient(
     60deg,
     rgb(62, 73, 232) 0%,
@@ -105,7 +111,7 @@ main {
 
 .top-sub-menu {
   box-shadow: 0px 0px 50px 5px var(--shadow-color);
-  border: 3px solid var(--border-color);
+  border: var(--card-border);
   padding: 0.75rem;
   opacity: 0;
   filter: blur(5px);
@@ -289,7 +295,7 @@ main {
 .take-off-button {
   background: var(--button-gradient);
   color: var(--white);
-  border-radius: 1rem;
+  border-radius: var(--radius-pill);
   padding: 0.75rem;
   display: flex;
   flex-direction: row;
@@ -307,7 +313,7 @@ main {
 .download-button {
   gap: 5px;
   background: var(--button-gradient);
-  border-radius: 0.75rem;
+  border-radius: var(--radius-pill);
   border: none;
   text-decoration: none;
   color: var(--white);
@@ -698,8 +704,8 @@ h4 {
   gap: 2px;
   background: var(--background-ui1);
   padding: 2px;
-  border-radius: 12px;
-  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  border: var(--card-border);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
 }
@@ -711,7 +717,7 @@ h4 {
   height: calc(100% - 4px);
   width: calc(50% - 1px);
   background: var(--button-gradient);
-  border-radius: 8px;
+  border-radius: var(--radius-pill);
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   box-shadow: 0px 0.5px 6px -0.5px var(--highlight-shadow-color);
   z-index: 1;
@@ -728,7 +734,7 @@ h4 {
 .lang-toggle-btn {
   padding: 6px 14px;
   border: none;
-  border-radius: 8px;
+  border-radius: var(--radius-pill);
   background: transparent;
   color: var(--text-color);
   font-family: "Montserrat", sans-serif;

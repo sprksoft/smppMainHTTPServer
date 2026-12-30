@@ -52,3 +52,8 @@ We launched our official site — a new place for everything about **Smartschool
 ## Late 2026
 ICO 🚂 
 We launched many new features with the biggest one being the NMBS widget and promoted two developers to developer coordinators
+
+## December 2026
+
+ICO 🏔️  
+**Smartschool++ 7.0.0**: a new widget tray, a rewritten planner and quick menu, and a snowman you can build yourself.

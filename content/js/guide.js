@@ -81,7 +81,6 @@ window.addEventListener("resize", updateActiveButton);
 function toggleMobileGuideMenu() {
   document.getElementById("guide-menu").classList.toggle("active");
   document.getElementById("overlay").classList.toggle("active");
-  console.log(document.getElementById("overlay"));
 }
 
 document

@@ -2,21 +2,21 @@
 
 ## dark Plant Update 🪴
 
-IMG /media/backgroundMatchaGreen.jpg  
+IMG /media/themes/matcha.webp  
 **Nieuwe planten** _ontgrendelbaar_ door groeivoortgang  
 **_Seizoensgebonden_** decoraties (bijv. _paaseieren, kerstverlichting_)  
 **Automatisch water geven** als het _regent_ (_geen vergeetachtigheid meer!_)
 
 ## dark Global Chat Update 2 🌐
 
-IMG /media/backgroundDarkSands.jpg
+IMG /media/bg-sands.webp
 Plant sticker — laat je plant aan iedereen zien
 Beantwoorden van berichten
 Automatisch aanvullen voor stickers
 
 ## dark Profiel personalisatie Update 🪪
 
-IMG /media/backgroundFluorescentGalaxy.jpg  
+IMG /media/bg-galaxy.webp  
 **Druk jezelf uit** met **_aangepaste_** profielfoto's  
 **Kies** je eigen _stijl_ en kleuren
 
@@ -36,15 +36,6 @@ IMG /media/backgroundFluorescentGalaxy.jpg
 
 # Kleine Patches 🔧
 
-## Planner Updates 📅
-
-**_Volledige_** planner vernieuwing (_soepelere UX_)
-
-## Nieuwe Spellen 🎮
-
-- **Tetris** (_klassieker herboren_)
-- **Pong**🏓 (_een multiplayer versie van pong_)
-
 ## Andere ♠️
 
 **_Dagelijkse API widget_** (bijv. _vader moppen, trivia_)
@@ -58,7 +49,7 @@ IMG /media/backgroundFluorescentGalaxy.jpg
 - **Berichtengedrag** komt nu _overeen met resultaten_ op kleine schermen
 - **Onderwerpen vastpinnen** (_snelle toegang_) 📌
 
-# Ideeen💡
+# Ideeën 💡
 
 ##
 

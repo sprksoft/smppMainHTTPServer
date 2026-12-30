@@ -57,6 +57,22 @@
       </svg>
       {{ Localize "widgets" }}
     </button>
+    <button class="guide-button" data-target="themes">
+      <svg
+        class="guide-button-icon"
+        viewBox="0 0 24 24"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M12 21C7 21 3 17 3 12S7 3 12 3S21 6.5 21 11C21 13.5 19 15 17 15H15C13.5 15 13 16.5 13.7 17.5C14.5 19 13.5 21 12 21ZM7.5 12H7.51M10 7.5H10.01M15 7.5H15.01"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+      {{ Localize "themes" }}
+    </button>
     <button class="guide-button" data-target="quick">
       <svg
         class="guide-button-icon"
@@ -193,6 +209,16 @@
   </section>
   <section id="settings">
     <h2>{{ Localize "how_to_configure_settings" }}</h2>
+    <img
+      class="guide-shot"
+      loading="lazy"
+      width="1600"
+      height="1000"
+      src="/media/shot-themes-small.webp"
+      srcset="/media/shot-themes-small.webp 800w, /media/shot-themes.webp 1600w"
+      sizes="(max-width: 1170px) 90vw, 800px"
+      alt="{{ Localize "settings" }}"
+    />
     <div class="instruction-card" style="margin-right: 10rem">
       <div class="instruction-card-top">
         <span class="instruction-number">1</span>
@@ -254,6 +280,16 @@
   </section>
   <section id="widgets">
     <h2>{{ Localize "how_to_use_widgets" }}</h2>
+    <img
+      class="guide-shot"
+      loading="lazy"
+      width="1600"
+      height="1000"
+      src="/media/shot-tray-small.webp"
+      srcset="/media/shot-tray-small.webp 800w, /media/shot-tray.webp 1600w"
+      sizes="(max-width: 1170px) 90vw, 800px"
+      alt="{{ Localize "widgets" }}"
+    />
     <div class="instruction-card" style="margin-right: 5rem">
       <div class="instruction-card-top">
         <span class="instruction-number">1</span>
@@ -351,14 +387,95 @@
       </div>
       <div class="instruction-card-bottom">
         <div class="instruction-card-icon">
-          <p class="instruction-icon">❌</p>
+          <p class="instruction-icon">🗑️</p>
         </div>
         <p class="instruction-description">{{ Localize "stow_away_desc" }}</p>
       </div>
     </div>
   </section>
+  <section id="themes">
+    <h2>{{ Localize "how_to_use_themes" }}</h2>
+    <img
+      class="guide-shot"
+      loading="lazy"
+      width="1600"
+      height="1000"
+      src="/media/shot-editor-small.webp"
+      srcset="/media/shot-editor-small.webp 800w, /media/shot-editor.webp 1600w"
+      sizes="(max-width: 1170px) 90vw, 800px"
+      alt="{{ Localize "themes" }}"
+    />
+    <div class="instruction-card" style="margin-right: 10rem">
+      <div class="instruction-card-top">
+        <span class="instruction-number">1</span>
+        <h3 class="instruction-title">{{ Localize "themes_make" }}</h3>
+      </div>
+      <div class="instruction-card-bottom">
+        <div class="instruction-card-icon">
+          <p class="instruction-icon">🎨</p>
+        </div>
+        <p class="instruction-description">{{ Localize "themes_make_desc" }}</p>
+      </div>
+    </div>
+    <div class="instruction-card" style="margin-left: 20rem">
+      <div class="instruction-card-top">
+        <span class="instruction-number">2</span>
+        <h3 class="instruction-title">{{ Localize "themes_finish" }}</h3>
+      </div>
+      <div class="instruction-card-bottom">
+        <div class="instruction-card-icon">
+          <p class="instruction-icon">🪟</p>
+        </div>
+        <p class="instruction-description">{{ Localize "themes_finish_desc" }}</p>
+      </div>
+    </div>
+    <div class="instruction-card" style="margin-right: 5rem">
+      <div class="instruction-card-top">
+        <span class="instruction-number">3</span>
+        <h3 class="instruction-title">{{ Localize "themes_share" }}</h3>
+      </div>
+      <div class="instruction-card-bottom">
+        <div class="instruction-card-icon">
+          <p class="instruction-icon">🌐</p>
+        </div>
+        <p class="instruction-description">{{ Localize "themes_share_desc" }}</p>
+      </div>
+    </div>
+    <img
+      class="guide-shot"
+      loading="lazy"
+      width="1600"
+      height="1000"
+      src="/media/shot-look-small.webp"
+      srcset="/media/shot-look-small.webp 800w, /media/shot-look.webp 1600w"
+      sizes="(max-width: 1170px) 90vw, 800px"
+      alt="{{ Localize "themes_look" }}"
+    />
+    <div class="instruction-card" style="margin-left: 10rem">
+      <div class="instruction-card-top">
+        <span class="instruction-number">4</span>
+        <h3 class="instruction-title">{{ Localize "themes_look" }}</h3>
+      </div>
+      <div class="instruction-card-bottom">
+        <div class="instruction-card-icon">
+          <p class="instruction-icon">🧡</p>
+        </div>
+        <p class="instruction-description">{{ Localize "themes_look_desc" }}</p>
+      </div>
+    </div>
+  </section>
   <section id="quick">
     <h2>{{ Localize "how_to_use_quick_menu" }}</h2>
+    <img
+      class="guide-shot"
+      loading="lazy"
+      width="1600"
+      height="1000"
+      src="/media/shot-quick-small.webp"
+      srcset="/media/shot-quick-small.webp 800w, /media/shot-quick.webp 1600w"
+      sizes="(max-width: 1170px) 90vw, 800px"
+      alt="{{ Localize "quick_menu" }}"
+    />
     <div class="instruction-card" style="margin-left: 10rem">
       <div class="instruction-card-top">
         <span class="instruction-number">1</span>

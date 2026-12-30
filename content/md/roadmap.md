@@ -2,21 +2,21 @@
 
 ## dark Plant Update 🪴
 
-IMG /media/backgroundMatchaGreen.webp  
+IMG /media/themes/matcha.webp  
 **New plants** _unlockable_ by growth progress  
 **_Seasonal_** decorations (e.g., _Easter eggs, Christmas lights_)  
 **Auto-watering** when it _rains_
 
 ## dark Global Chat Update 2 🌐
 
-IMG /media/backgroundDarkSands.webp
+IMG /media/bg-sands.webp
 Plant sticker — show off your plant to everyone
 Replying to messages
 Auto complete for stickers
 
 ## dark Profile personalization Update 🪪
 
-IMG /media/backgroundFluorescentGalaxy.webp  
+IMG /media/bg-galaxy.webp  
 **Express yourself** with **_custom_** profile pictures  
 **Choose** your own _style_ and colours
 
@@ -39,15 +39,6 @@ _Already fully compatible_ with **Smarter** & **Smartest Smartschool**.
 - **Voice Chat**🎙️ (_moderation & safety concerns_)
 
 # Small Patches 🔧
-
-## Planner Updates 📅
-
-**_Complete_** planner remake (_smoother UX_)
-
-## New Games 🎮
-
-- **Tetris** (_classic reborn_)
-- **Pong**🏓 (_a multiplayer version of pong_)
 
 ## Other ♠️
 

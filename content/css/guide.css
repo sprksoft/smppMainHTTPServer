@@ -26,8 +26,8 @@ html {
 }
 
 .guide-button {
-  padding: 1rem 1rem;
-  border-radius: 0.75rem;
+  padding: 0.85rem 1.1rem;
+  border-radius: var(--radius-pill);
   text-align: left;
   width: 12rem;
   transition: all 0.3s ease;
@@ -159,8 +159,19 @@ h2 {
   rotate: 90deg;
 }
 
+.guide-shot {
+  width: 100%;
+  max-width: 50rem;
+  height: auto;
+  box-sizing: border-box;
+  border: var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: 0px 0px 45px 10px var(--shadow-color);
+}
+
 .instruction-card {
-  border-radius: 2rem;
+  border: var(--card-border);
+  border-radius: var(--radius-card);
   background: var(--card-gradient);
   box-shadow: 0px 0px 10px 0px var(--shadow-color) inset,
     0px 5px 30px 0px var(--shadow-color);
@@ -272,6 +283,7 @@ h2 {
     margin-left: 0 !important;
     margin-right: 0 !important;
     width: 100%;
+    box-sizing: border-box;
   }
 
   .instruction-description {

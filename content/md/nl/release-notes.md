@@ -1,3 +1,28 @@
+# 7.0.0
+
+## Nieuw ✨
+
+- **Widgetlade** onderaan, gesorteerd per categorie 🧩
+- Druk op **W** om een widget te zoeken 🔍
+- Voeg dezelfde widget **zo vaak toe als je wil** ➕
+- **Quicks**-widget met je favoriete links ⚡
+- **Foto**-widget met je eigen afbeeldingen 🖼️
+- **Sneeuw**-widget, en een sneeuwman om zelf te maken ⛄
+- **Nieuwe thema's**, zoals North Cascades en Dark Cascades 🏔️
+- **Smartschool-look**: kies "Disable themes" in de instellingen om de originele stijl terug te krijgen 🧡
+
+## Updates 🚀
+
+- **Thema-editor**: kies kleuren rechtstreeks uit je achtergrond en voeg wat korrel toe 🎨
+- **Snelmenu** zoekt beter en gaat tot diep in je vakken 🔎
+- **Pomodoro, Punten, Kalender, Notities en Aftellen** kregen een frisse stijl 💅
+
+## Herwerkt 🔧
+
+- **Planner**-widget volgt de kleuren van je thema 📅
+- **Taken**-widget: open taken in de planner, vink ze af en maak dat ongedaan als het nodig is ✅
+- **Weer-overlays** 🌨️
+
 # 6.0.0
 
 ## Nieuw ✨

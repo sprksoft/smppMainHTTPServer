@@ -8,7 +8,6 @@
       content="https://raw.githubusercontent.com/frickingbird8002/smpp-images/main/icon128.png"
     />
     <link rel="stylesheet" href="/css/styles.css" />
-    <link rel="stylesheet" href="/css/i18n.css" />
     <link rel="stylesheet" href="/static/{{ .ThemeCSS }}" />
     {{ if ne .MainCSS "null"}}
     <link rel="stylesheet" href="/css/{{ .MainCSS }}" />
@@ -19,34 +18,6 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
-    {{ if eq .Page "index" }}
-    <link rel="preload" as="image" href="/media/previewDarkSands.webp" />
-    <link rel="preload" as="image" href="/media/previewMidnightSapphire.webp" />
-    <link
-      rel="preload"
-      as="image"
-      href="/media/previewFluorescentGalaxy.webp"
-    />
-    {{ if eq .IsMobile false}}
-    <link
-      rel="preload"
-      as="image"
-      href="/media/backgroundMidnightSapphire.webp"
-    />
-    <link rel="preload" as="image" href="/media/backgroundDarkSands.webp" />
-    <link
-      rel="preload"
-      as="image"
-      href="/media/backgroundFluorescentGalaxy.webp"
-    />
-    <link rel="preload" as="image" href="/media/backgroundRubyEclipse.webp" />
-    <link rel="preload" as="image" href="/media/backgroundCherryHaze.webp" />
-    {{ end }}
-    <link rel="preload" as="image" href="/media/previewPlanner1.webp" />
-    <link rel="preload" as="image" href="/media/previewDelijn.webp" />
-    <link rel="preload" as="image" href="/media/previewPlanner2.webp" />
-
-    {{ end }}
     <link rel="icon" href="/static/smpp_logo128.png" />
     <title>{{ .PageTitle }}</title>
   </head>
@@ -588,3 +559,54 @@
     {{ end }}
   </body>
 </html>
+
+{{ define "window-buttons" }}
+<svg
+    class="traffic-light-button"
+    viewBox="0 0 85.4 85.4"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <g clip-rule="evenodd" fill-rule="evenodd">
+      <path
+        d="m42.7 85.4c23.6 0 42.7-19.1 42.7-42.7s-19.1-42.7-42.7-42.7-42.7 19.1-42.7 42.7 19.1 42.7 42.7 42.7z"
+        fill="#e24b41"
+      />
+      <path
+        d="m42.7 81.8c21.6 0 39.1-17.5 39.1-39.1s-17.5-39.1-39.1-39.1-39.1 17.5-39.1 39.1 17.5 39.1 39.1 39.1z"
+        fill="#ed6a5f"
+      />
+    </g>
+  </svg>
+  <svg
+    class="traffic-light-button"
+    viewBox="0 0 85.4 85.4"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <g clip-rule="evenodd" fill-rule="evenodd">
+      <path
+        d="m42.7 85.4c23.6 0 42.7-19.1 42.7-42.7s-19.1-42.7-42.7-42.7-42.7 19.1-42.7 42.7 19.1 42.7 42.7 42.7z"
+        fill="#e1a73e"
+      />
+      <path
+        d="m42.7 81.8c21.6 0 39.1-17.5 39.1-39.1s-17.5-39.1-39.1-39.1-39.1 17.5-39.1 39.1 17.5 39.1 39.1 39.1z"
+        fill="#f6be50"
+      />
+    </g>
+  </svg>
+  <svg
+    class="traffic-light-button"
+    viewBox="0 0 85.4 85.4"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <g clip-rule="evenodd" fill-rule="evenodd">
+      <path
+        d="m42.7 85.4c23.6 0 42.7-19.1 42.7-42.7s-19.1-42.7-42.7-42.7-42.7 19.1-42.7 42.7 19.1 42.7 42.7 42.7z"
+        fill="#2dac2f"
+      />
+      <path
+        d="m42.7 81.8c21.6 0 39.1-17.5 39.1-39.1s-17.5-39.1-39.1-39.1-39.1 17.5-39.1 39.1 17.5 39.1 39.1 39.1z"
+        fill="#61c555"
+      />
+    </g>
+  </svg>
+{{ end }}

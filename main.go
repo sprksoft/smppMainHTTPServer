@@ -16,7 +16,7 @@ func main() {
 
 	http.HandleFunc("/", handler.DynamicHandler)
 	http.HandleFunc("/favicon.ico", func(w http.ResponseWriter, r *http.Request) {
-		http.ServeFile(w, r, "content/static/favicon.ico")
+		http.ServeFile(w, r, "content/static/smpp_logo128.png")
 	})
 	http.HandleFunc("/set-lang", handler.SetLanguageHandler)
 	http.HandleFunc("/set-mode", handler.SetModeHandler)
