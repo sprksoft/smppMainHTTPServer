@@ -1,3 +1,22 @@
+# 7.1.0
+
+## Nieuw ✨
+
+- **Berichten**-widget: je nieuwste berichten op je startpagina, met een label bij wat je nog niet gelezen hebt 💬
+- **Zijbalk**: zet de bovenste balk rechts op je scherm 📐
+- **Touchscreen**: versleep je widgets met je vinger 👆
+
+## Updates 🚀
+
+- **Punten**-widget: wissel tussen periodes en bekijk voor elke periode je gemiddelde en resultaten 📊
+- **Kleine schermen**: alles schaalt mee, zodat vensters en knoppen in beeld blijven 💻
+- **Pomodoro** toont sessies van meer dan een uur nu juist ⏱️
+- **Widgetlade** toont de titels van de widgets weer 🧩
+
+## Herwerkt 🔧
+
+- **NMBS**-widget heeft nu dezelfde stijl als De Lijn 🚆
+
 # 7.0.0
 
 ## Nieuw ✨

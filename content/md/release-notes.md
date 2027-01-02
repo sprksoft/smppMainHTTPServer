@@ -1,3 +1,22 @@
+# 7.1.0
+
+## New ✨
+
+- **Messages** widget: your latest messages on your homepage, with a label on the ones you haven't read 💬
+- **Sidebar**: move the top bar to the right side of your screen 📐
+- **Touchscreen**: move your widgets with your finger 👆
+
+## Updates 🚀
+
+- **Grades** widget: switch between periods and see your average and results for each one 📊
+- **Small screens**: everything scales along, so windows and buttons stay in view 💻
+- **Pomodoro** shows sessions longer than an hour correctly ⏱️
+- **Widget tray** shows the widget titles again 🧩
+
+## Reworks 🔧
+
+- **NMBS** widget now has the same style as De Lijn 🚆
+
 # 7.0.0
 
 ## New ✨
